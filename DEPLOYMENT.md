@@ -48,7 +48,7 @@ dist
 Set this frontend environment variable to your deployed backend URL:
 
 ```text
-VITE_API_URL=https://your-backend-url.example
+VITE_API_URL=https://mental-health-chatbot-l3sm.onrender.com
 ```
 
 Then rebuild/redeploy the frontend after setting `VITE_API_URL`.
