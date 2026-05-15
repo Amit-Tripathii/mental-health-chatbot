@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+venv/
+.venv/
+
+# Node/Vite
+frontend/node_modules/
+frontend/dist/
+
+# Local runtime data
+backend/data/chatbot.db
+
+# Environment files
+.env
+.env.*

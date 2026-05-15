@@ -1,0 +1,13 @@
+-r requirements.txt
+
+# Optional local/offline ML enhancements.
+# These are not required for deployment because app.py falls back to keyword
+# emotion detection and lexical intent matching when they are unavailable.
+torch==2.9.0
+sentence-transformers==5.1.2
+numpy==2.3.4
+pandas==2.3.3
+scikit-learn==1.7.2
+nltk==3.9.2
+joblib==1.5.2
+argostranslate==1.10.0
